@@ -14,3 +14,131 @@ body {
 }
 
 /* add styles here */
+header {
+  background-image: url(images/florence.jpg);  
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  min-height: 500px;
+  position: relative;
+  
+}
+#topbar {
+
+  background-image: url(images/logo.svg);      
+  background-size: 60px;
+  background-repeat: no-repeat;
+  background-position: 10px 5px;
+  height: 100px;
+  display: flex;
+  justify-content: space-between;
+  margin: 0px;
+  padding: 30px 100px;
+}
+
+
+#topbar ul {
+  margin: 0;
+  padding: 0;
+}
+
+#topbar li {
+  display: inline-block;
+  list-style: none;
+  margin-right: 30px;
+}
+
+#topbar a {
+  color: #51279B;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px;
+}
+
+#topbar a:visited {
+  color: #8662C7;
+}
+
+#topbar a:hover {
+  color: #8662C7;
+  text-decoration: underline;
+}
+
+header > div {
+  margin: 100px 0 0 80px;
+  color: white;
+}
+
+header h2 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 30px;
+  font-weight: 300;
+  margin-bottom: 20px;
+}
+
+header > div > a {
+  background-color: #51279B;
+  color: #fff;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  display: inline-block;
+  font-weight: 600;
+}
+header > div > a:hover {
+  background-color: #8662C7;
+}
+
+
+
+main {
+  display: flex;
+  justify-content: space-between;
+  margin: 30px auto;
+  width: 100%;
+}
+
+
+.card {
+  display: inline-block;   
+  width: 30%;              
+  margin: 10px;
+  background: white;
+}
+.card img {
+  width: 100%;             
+  display: block;
+}
+
+.card div {
+  padding: 10px;
+}
+
+.card h3 {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.card .description {
+  font-size: 12px;
+  color: #555;
+}
+
+.social {
+  margin-top: 10px;
+  font-size: 12px;
+}
+.social span {
+  background-size: contain;
+  background-repeat: no-repeat;
+  padding-left: 25px;
+  margin-right: 10px;
+}
+.social .heart   { background-image: url(images/heart.png); }
+.social .comment { background-image: url(images/comment.png); }
+
+
